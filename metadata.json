@@ -1,0 +1,6 @@
+{
+  "name": "CreatorMind AI",
+  "description": "The AI that learns you before it creates for you. Custom-tailored content ideas, scripts, and analytical coaching matching your creator DNA.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
